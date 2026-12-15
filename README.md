@@ -7,4 +7,4 @@ Data & AI Engineer and Tech Lead at Agtegra Cooperative, SD, USA. I work at the 
 - Computer Vision & Vision Transformers
 - Large Language Models
 - Precision Agriculture & Agricultural Data Analysis
-- AI Systems & Enterprise A
+- AI Systems & Enterprise Applications
